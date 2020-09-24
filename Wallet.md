@@ -7,20 +7,3 @@ Digital signatures allow users to verify the miner which created the block and t
 The public key is known to the network and it also serves as the address of the wallet. The private is kept private to the miner. If you lose it, you are screwed. 
 
 ## Documentation 
-
-To make things organized, we will create a `utils.js` file to handle all the cryptography stuff.
-
-### `utils.js`
-| Function Name    | static? | Parameters      | Returns     |
-|------------------|---------|-----------------|-------------|
-| generateKeyPairs | yes     |            | A key pair  |
-| generateId       | yes     |            | a unique ID |
-| generateHash     | yes     | data            | hash        |
-
-### `wallet.js`
-
-| Function Name    | static? | Parameters      | Returns     |
-|------------------|---------|-----------------|-------------|
-| constructor | yes     |            | A key pair  |
-| sign             | no     | hash, publicKey | signature   |
-| submitTransaction| no | | |
